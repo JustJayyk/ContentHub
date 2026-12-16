@@ -13,4 +13,4 @@ A skit about finals week as a college student.
 
 ## Notes
 
-- 
+- Make it a slew of Finals week stresses, Grade, Laziness, Exams,ect
